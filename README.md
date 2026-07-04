@@ -63,5 +63,4 @@ Calculates telemetry and service tracking reliability starting at **100%** (1.0)
 1. **Lateness Definition**: Assumed a default threshold of **15 minutes** past scheduled arrival is considered "late".
 2. **Quarantined Impact on Metrics**: Assumed quarantined trips should be excluded from OTP percentage and delay calculations to prevent corrupted rows from swinging averages, but they still drop the route's overall data confidence.
 3. **Questions we would ask Priya**:
-   - *"Do we want to automatically file maintenance work orders for telemetry devices that trigger quarantine logic more than twice a week?"*
    - *"How should we report trips where the driver skipped stops: should they be counted as on-time if the final arrival was on time, or marked as service failures?"*
